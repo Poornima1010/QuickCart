@@ -1,0 +1,14 @@
+@'
+.vs/
+**/bin/
+**/obj/
+**/node_modules/
+**/dist/
+**/.angular/
+.env
+.env.*
+appsettings.Development.json
+*.log
+.DS_Store
+Thumbs.db
+'@ | Set-Content -Encoding UTF8 .gitignore

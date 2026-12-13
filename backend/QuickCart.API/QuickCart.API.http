@@ -1,0 +1,151 @@
+
+@QuickCart.API_HostAddress = https://localhost:7107
+
+### ==============================
+### PRODUCT API
+### ==============================
+
+### 1. GET - View all products
+GET {{QuickCart.API_HostAddress}}/api/products
+Accept: application/json
+
+###
+
+### 2. POST - Add a product with CategoryId
+POST {{QuickCart.API_HostAddress}}/api/products
+Content-Type: application/json
+
+{
+  "name": "Mobile",
+  "description": "Samsung Galaxy Mobile",
+  "price": 25000,
+  "stock": 20,
+  "categoryId": 3
+}
+
+###
+
+### 3. GET - View product by ID
+GET {{QuickCart.API_HostAddress}}/api/products/8
+Accept: application/json
+
+###
+
+### 4. PUT - Update product
+PUT {{QuickCart.API_HostAddress}}/api/products/8
+Content-Type: application/json
+
+{
+  "name": "Samsung Mobile",
+  "description": "Updated Samsung Mobile",
+  "price": 27000,
+  "stock": 25,
+  "categoryId": 3
+}
+
+###
+
+### 5. DELETE - Delete product
+DELETE {{QuickCart.API_HostAddress}}/api/products/2
+
+### ==============================
+### CATEGORY API
+### ==============================
+
+### 6. GET - View all categories
+GET {{QuickCart.API_HostAddress}}/api/categories
+Accept: application/json
+
+###
+
+### 7. POST - Add category
+POST {{QuickCart.API_HostAddress}}/api/categories
+Content-Type: application/json
+
+{
+  "name": "Electronics",
+  "description": "Electronic products"
+}
+
+###
+
+### 8. GET - View category by ID
+GET {{QuickCart.API_HostAddress}}/api/categories/3
+Accept: application/json
+
+###
+
+### 9. PUT - Update category
+PUT {{QuickCart.API_HostAddress}}/api/categories/3
+Content-Type: application/json
+
+{
+  "name": "Electronics & Gadgets",
+  "description": "Mobiles, laptops and electronic produc
+ts"
+}
+###
+
+### 10. DELETE - Delete category
+DELETE {{QuickCart.API_HostAddress}}/api/categories/2
+
+###
+
+### ==============================
+### ORDER API
+### ==============================
+
+### 11. GET - View all orders with OrderItems and Products
+GET {{QuickCart.API_HostAddress}}/api/orders
+Accept: application/json
+
+###
+
+### 12. POST - Add order
+POST {{QuickCart.API_HostAddress}}/api/orders
+Content-Type: application/json
+
+{
+  "customerName": "Poornima",
+  "totalAmount": 27000,
+  "status": "Pending"
+}
+
+###
+
+### 13. GET - View order by ID with OrderItems and Products
+GET {{QuickCart.API_HostAddress}}/api/orders/1
+Accept: application/json
+###
+
+### 14. PUT - Update order
+PUT {{QuickCart.API_HostAddress}}/api/orders/1
+Content-Type: application/json
+
+{
+  "customerName": "Poornima",
+  "totalAmount": 28000,
+  "status": "Confirmed"
+}
+
+###
+
+### 15. DELETE - Delete order
+DELETE {{QuickCart.API_HostAddress}}/api/orders/1
+
+### 16. GET - View all order items
+GET {{QuickCart.API_HostAddress}}/api/orderitems
+Accept: application/json
+
+###
+
+### 17. POST - Add order item
+POST {{QuickCart.API_HostAddress}}/api/orderitems
+Content-Type: application/json
+
+{
+  "orderId": 1,
+  "productId": 8,
+  "quantity": 1,
+  "unitPrice": 27000
+}
