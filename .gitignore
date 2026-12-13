@@ -1,5 +1,4 @@
-@'
-.vs/
+﻿.vs/
 **/bin/
 **/obj/
 **/node_modules/
@@ -8,11 +7,8 @@
 .env
 .env.*
 appsettings.Development.json
+*.csproj.user
+**/.vscode/mcp.json
 *.log
 .DS_Store
 Thumbs.db
-'@ | Set-Content -Encoding UTF8 .gitignore
-*.csproj.user
-.vscode/mcp.json
-
-frontend/quickcart-ui/.vscode/mcp.json
